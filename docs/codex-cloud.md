@@ -49,7 +49,7 @@ Codex 앱의 **클라우드 환경** 설정에서 진행한다.
 
 ## 알아 둘 것
 
-[Claude 클라우드 안내의 알아 둘 것](claude-cloud.md#알아-둘-것)과 같다.
+[Claude 클라우드 안내의 알아 둘 것](claude-cloud.md#알아-둘-것)과 같다. 문제가 생기면 [문제 해결](troubleshooting.md)을 본다.
 
 ## 문의
 
