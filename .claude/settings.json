@@ -1,0 +1,5 @@
+{
+  "permissions": {
+    "deny": ["Bash(env)", "Bash(printenv:*)", "Bash(echo $DONGSEO_PASSWORD*)", "Bash(echo $DONGSEO_OTP_SECRET*)", "Bash(echo $EVERYTIME_*)", "Bash(echo $CBT_*)", "Read(.env*)"]
+  }
+}
